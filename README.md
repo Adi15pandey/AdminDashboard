@@ -52,3 +52,4 @@ AdminDashboard/
 - Search and filtering
 - Image upload support
 # AdminDashboard
+# AdminDashboard
